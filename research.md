@@ -1,7 +1,7 @@
 
 # HarithaTrack – Research
 
-## 1. Problem (5 lines)
+## 1. Problem 
 
 1. Haritha Karma Sena workers collect non-biodegradable waste from households in their assigned wards.
 2. They need to visit multiple households according to collection schedules.
